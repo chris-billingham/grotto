@@ -1,2 +1,8 @@
-// Core package — shared data models and utilities
-export {};
+export type { BlockType, Visibility, Document, Block, Link } from "./types.js";
+export { GrottoDB } from "./db.js";
+export {
+  NoteStore,
+  type CreateDocumentInput,
+  type CreateBlockInput,
+  type CreateLinkInput,
+} from "./NoteStore.js";
