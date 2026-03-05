@@ -6,3 +6,10 @@ export {
   type CreateBlockInput,
   type CreateLinkInput,
 } from "./NoteStore.js";
+export {
+  markdownToBlocks,
+  blocksToMarkdown,
+  extractWikilinks,
+  parseFrontmatter,
+  serialiseFrontmatter,
+} from "./markdown.js";
